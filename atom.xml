@@ -10,7 +10,31 @@
   <rights>All rights reserved 2026, octagoningly</rights>
   <subtitle>Sky is limit！</subtitle>
   <title>octagon</title>
-  <updated>2026-11-10T04:42:28.982Z</updated>
+  <updated>2026-11-16T16:19:06.124Z</updated>
+  <entry>
+    <author>
+      <name>octagoningly</name>
+    </author>
+    <category term="工具" scheme="https://octagoningly.github.io/categories/%E5%B7%A5%E5%85%B7/"/>
+    <category term="嵌入式" scheme="https://octagoningly.github.io/tags/%E5%B5%8C%E5%85%A5%E5%BC%8F/"/>
+    <category term="Proteus" scheme="https://octagoningly.github.io/tags/Proteus/"/>
+    <category term="仿真" scheme="https://octagoningly.github.io/tags/%E4%BB%BF%E7%9C%9F/"/>
+    <category term="环境配置" scheme="https://octagoningly.github.io/tags/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/"/>
+    <content>
+      <![CDATA[<h2 id="一-安装主程序"><a class="markdownIt-Anchor" href="#一-安装主程序"></a> 一、安装主程序</h2><ol><li><p>下载压缩包并解压，右键<strong>以管理员权限</strong>运行安装包内的 <code>proteus9.1.SP2.exe</code>。</p></li><li><p>一路点击 <strong>Next</strong>，在安装位置一步二选一：</p><ul><li>选择第一项，默认安装到 C 盘；</li><li>或选择第二项，自定义安装位置（记住该路径，后面会用到）。</li></ul><p><img src="/img/posts/proteus/file-20261116235135602.png" alt="安装位置选择" /></p></li><li><p>安装完成后点击 <strong>Close</strong> 关闭窗口。</p></li></ol><h2 id="二-安装许可证licence-manager"><a class="markdownIt-Anchor" href="#二-安装许可证licence-manager"></a> 二、安装许可证（Licence Manager）</h2><ol><li><p>点击 Windows 开始菜单，在「最近添加」中找到 <strong>Licence Manager</strong>，右键<strong>以管理员权限</strong>运行。</p><p><img src="/img/posts/proteus/file-20261116235646898.png" alt="打开 Licence Manager" /></p></li><li><p>点击左上角「打开文件」图标。</p><p><img src="/img/posts/proteus/file-20261116235725997.png" alt="打开文件" /></p></li><li><p>选择压缩包 <code>Crack</code> 路径下的 <code>license.lxk</code> 文件。</p><p><img src="/img/posts/proteus/file-20261116235811053.png" alt="选择 license.lxk" /></p></li><li><p>先点击左侧栏新增的第一个文件，再点击上方的 <strong>Install License</strong> 按钮。若右侧出现文件条目，即表示许可证安装成功。</p><p><img src="/img/posts/proteus/file-20261116235957384.png" alt="安装许可证" /></p><p><img src="/img/posts/proteus/file-20261117000107353.png" alt="许可证安装成功" /></p></li></ol><h2 id="三-替换程序文件"><a class="markdownIt-Anchor" href="#三-替换程序文件"></a> 三、替换程序文件</h2><ol><li>回到安装压缩包的 <code>Crack</code> 路径，同时复制其中的 <code>Bin</code> 和 <code>Translate</code> 两个文件夹。</li><li>前往第一步中选定的安装路径（例如 <code>D:\app2\Proteus 9 Professional</code>），在此处粘贴，弹出提示时选择「替换」。</li></ol><h2 id="四-验证安装"><a class="markdownIt-Anchor" href="#四-验证安装"></a> 四、验证安装</h2><ol><li>进入压缩包中的「测试文件」路径，打开测试工程 <code>Ledseg_project.pdsprj</code>。</li><li>点击左下角运行，仿真成功即可。</li></ol><h2 id="五-常见问题"><a class="markdownIt-Anchor" href="#五-常见问题"></a> 五、常见问题</h2><p>若运行时出现下图所示错误：</p><p><img src="/img/posts/proteus/file-20261117000735275.jpg" alt="运行错误示例" /></p><ol><li>左键单击仿真项目中的单片机；</li><li>在弹出的属性中选择 <strong>Program File</strong>，手动选取其中的 <code>Jsmcu_P01_LEDSEG.hex</code> 文件；</li><li>点击确定，重新运行即可。</li></ol><hr /><blockquote><p>[!NOTE]<br />关于软件获取：本文仅记录环境配置步骤。Proteus 为 Labcenter Electronics 的商业软件，建议通过<a href="https://www.labcenter.com/">官方网站</a>获取正版授权；学生和教师可查看是否有教育版/免费许可政策。本文不提供、也不托管任何破解补丁或授权文件。</p></blockquote>]]>
+    </content>
+    <id>https://octagoningly.github.io/2026/11/17/proteus-professional-9.1-config/</id>
+    <link href="https://octagoningly.github.io/2026/11/17/proteus-professional-9.1-config/"/>
+    <published>2026-11-16T16:18:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="一-安装主程序"><a class="markdownIt-Anchor" href="#一-安装主程序"></a> 一、安装主程序</h2>
+<ol>
+<li>
+<p>下载压缩包并解压，右键<strong>以管理员权限</strong>运行安装包内的 <code]]>
+    </summary>
+    <title>Proteus Professional 9.1 环境配置</title>
+    <updated>2026-11-16T16:19:06.124Z</updated>
+  </entry>
   <entry>
     <author>
       <name>octagoningly</name>
